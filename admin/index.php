@@ -7,15 +7,15 @@ require 'auth.php';
 $student = [
     'id'       => $_SESSION['user']['id'],
     'name'     => $_SESSION['user']['name'],
-    'birthdate'=> '2008-03-15',
-    'age'      => 16,
-    'gender'   => 'FEMALE',
-    'address'  => 'Purok haduken, Barangay 67, hakdog City',
+    'birthdate'=> '2005-04-26',
+    'age'      => 21,
+    'gender'   => 'MALE',
+    'address'  => 'Purok jupiter, Barangay 6677, moon City',
     'email'    => $_SESSION['user']['username'] . '@school.edu.ph',
     'phone'    => '09092327266',
-    'guardian' => 'KAYIE Hamada',
+    'guardian' => 'JB Hamada',
     'guardian_rel'     => 'Father',
-    'guardian_contact' => '0912873578',
+    'guardian_contact' => '906767676',
     'status'   => 'Active',
 ];
 
